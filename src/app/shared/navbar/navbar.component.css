@@ -2,14 +2,16 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: #1e293b;
-  color: white;
+  background: var(--navbar-bg);
+  color: var(--navbar-text);
   padding: 15px 40px;
+  transition: background .3s ease, color .3s ease;
 }
 
 .logo {
   font-size: 24px;
   font-weight: bold;
+  color: var(--navbar-text);
 }
 
 .nav-links {
@@ -21,9 +23,10 @@
 }
 
 .nav-links a {
-  color: white;
+  color: var(--navbar-text);
   text-decoration: none;
   font-weight: 500;
+  transition: color .3s ease;
 }
 
 .nav-links a:hover,
@@ -31,25 +34,23 @@
   color: #38bdf8;
 }
 
-
-
 /* ===========================
    Tablet
 =========================== */
 
-@media (max-width: 768px) {
+@media (max-width:768px){
 
-    nav {
-        padding: 15px 25px;
-    }
+  .navbar{
+    padding:15px 25px;
+  }
 
-    .logo {
-        font-size: 22px;
-    }
+  .logo{
+    font-size:22px;
+  }
 
-    ul {
-        gap: 15px;
-    }
+  .nav-links{
+    gap:15px;
+  }
 
 }
 
@@ -57,18 +58,31 @@
    Mobile
 =========================== */
 
-@media (max-width: 576px) {
+@media (max-width:576px){
 
-    nav {
-        flex-direction: column;
-        gap: 15px;
-        padding: 15px;
-    }
+  .navbar{
+    flex-direction:column;
+    gap:15px;
+    padding:15px;
+  }
 
-    ul {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 12px;
-    }
+  .nav-links{
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:12px;
+  }
 
+}
+
+.theme-btn{
+    background:none;
+    border:none;
+    cursor:pointer;
+    font-size:22px;
+    color:var(--navbar-text);
+    transition:.3s;
+}
+
+.theme-btn:hover{
+    transform:scale(1.2);
 }

@@ -1,1 +1,85 @@
 /* You can add global styles to this file, and also import other style files */
+/* =========================================
+   Global Theme Variables
+========================================= */
+
+:root {
+
+  /* Background */
+  --bg-color: #ffffff;
+
+  /* Cards */
+  --card-bg: #ffffff;
+
+  /* Text */
+  --text-color: #1e293b;
+  --secondary-text: #64748b;
+
+  /* Primary Color */
+  --primary-color: #2563eb;
+
+  /* Navbar */
+  --navbar-bg: #1e293b;
+  --navbar-text: #ffffff;
+
+  /* Footer */
+  --footer-bg: #1e293b;
+  --footer-text: #ffffff;
+
+}
+
+/* =========================================
+   Dark Theme
+========================================= */
+
+.dark-theme {
+
+  --bg-color: #0f172a;
+
+  --card-bg: #1e293b;
+
+  --text-color: #f8fafc;
+
+  --secondary-text: #cbd5e1;
+
+  --primary-color: #3b82f6;
+
+  --navbar-bg: #020617;
+
+  --navbar-text: #ffffff;
+
+  --footer-bg: #020617;
+
+  --footer-text: #ffffff;
+
+}
+
+/* =========================================
+   Global Styles
+========================================= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+
+  margin: 0;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  background: var(--bg-color);
+
+  color: var(--text-color);
+
+  transition: background .3s ease, color .3s ease;
+
+}
+
+
+* {
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
+}

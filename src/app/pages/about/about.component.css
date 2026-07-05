@@ -8,26 +8,27 @@
   text-align: center;
   font-size: 40px;
   margin-bottom: 40px;
-  color: #1e293b;
+  color: var(--text-color);
 }
 
 .about-text h2 {
-  color: #2563eb;
+  color: var(--primary-color);
   margin-bottom: 10px;
 }
 
 .about-text h3 {
   margin-top: 25px;
-  color: #334155;
+  color: var(--text-color);
 }
 
 .about-text p {
   line-height: 1.8;
-  color: #555;
+  color: var(--secondary-text);
 }
 
 .about-text ul {
   padding-left: 20px;
+  color: var(--secondary-text);
 }
 
 .skills {
@@ -38,17 +39,15 @@
 }
 
 .skills span {
-  background: #2563eb;
+  background: var(--primary-color);
   color: white;
   padding: 8px 16px;
   border-radius: 20px;
   font-size: 14px;
 }
 
-
-
 /* ===========================
-   Tablet (768px and below)
+   Tablet
 =========================== */
 @media (max-width: 768px) {
 
@@ -59,28 +58,13 @@
 
   .about h1 {
     font-size: 34px;
+    margin-bottom: 30px;
   }
 
-  .about-text h2 {
-    font-size: 26px;
-  }
-
-  .about-text h3 {
-    font-size: 22px;
-  }
-
-  .about-text p,
-  .about-text li {
-    font-size: 16px;
-  }
-
-  .skills {
-    justify-content: center;
-  }
 }
 
 /* ===========================
-   Mobile (576px and below)
+   Mobile
 =========================== */
 @media (max-width: 576px) {
 
@@ -94,25 +78,16 @@
   }
 
   .about-text h2 {
-    font-size: 22px;
+    font-size: 24px;
   }
 
   .about-text h3 {
-    font-size: 18px;
+    font-size: 20px;
   }
 
   .about-text p,
   .about-text li {
     font-size: 15px;
-    text-align: justify;
   }
 
-  .skills {
-    justify-content: center;
-  }
-
-  .skills span {
-    font-size: 13px;
-    padding: 6px 12px;
-  }
 }

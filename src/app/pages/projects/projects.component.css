@@ -69,3 +69,70 @@
 .buttons a:hover{
     background:#2563eb;
 }
+
+/* ===========================
+   Tablet (768px and below)
+=========================== */
+@media (max-width: 768px) {
+
+  .projects {
+    padding: 40px 20px;
+  }
+
+  .projects h1 {
+    font-size: 34px;
+    margin-bottom: 30px;
+  }
+
+  .project-container {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .buttons {
+    justify-content: center;
+  }
+}
+
+/* ===========================
+   Mobile (576px and below)
+=========================== */
+@media (max-width: 576px) {
+
+  .projects {
+    padding: 30px 15px;
+  }
+
+  .projects h1 {
+    font-size: 28px;
+  }
+
+  .card h2 {
+    font-size: 22px;
+  }
+
+  .card p {
+    font-size: 15px;
+  }
+
+  .tech {
+    justify-content: center;
+  }
+
+  .tech span {
+    font-size: 13px;
+    padding: 6px 12px;
+  }
+
+  .buttons {
+    flex-direction: column;
+  }
+
+  .buttons a {
+    text-align: center;
+    width: 100%;
+  }
+}

@@ -43,3 +43,56 @@ button {
 button:hover {
     background: #1d4ed8;
 }
+
+
+/* ===========================
+   Tablet (768px and below)
+=========================== */
+@media (max-width: 768px) {
+
+  .contact {
+    margin: 30px auto;
+    padding: 20px;
+  }
+
+  .contact h1 {
+    font-size: 34px;
+  }
+
+  input,
+  textarea,
+  button {
+    font-size: 15px;
+  }
+}
+
+/* ===========================
+   Mobile (576px and below)
+=========================== */
+@media (max-width: 576px) {
+
+  .contact {
+    margin: 20px auto;
+    padding: 15px;
+  }
+
+  .contact h1 {
+    font-size: 28px;
+  }
+
+  label {
+    font-size: 15px;
+  }
+
+  input,
+  textarea {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  button {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+  }
+}

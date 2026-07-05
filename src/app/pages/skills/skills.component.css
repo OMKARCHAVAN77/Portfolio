@@ -35,3 +35,56 @@
     border-radius:10px;
     transition:width 0.8s ease;
 }
+
+
+/* ===========================
+   Tablet (768px and below)
+=========================== */
+@media (max-width: 768px) {
+
+  .skills-section {
+    margin: 30px auto;
+    padding: 20px;
+  }
+
+  .skills-section h1 {
+    font-size: 34px;
+    margin-bottom: 30px;
+  }
+
+  .skill-header {
+    font-size: 16px;
+  }
+
+  .progress {
+    height: 14px;
+  }
+}
+
+/* ===========================
+   Mobile (576px and below)
+=========================== */
+@media (max-width: 576px) {
+
+  .skills-section {
+    margin: 20px auto;
+    padding: 15px;
+  }
+
+  .skills-section h1 {
+    font-size: 28px;
+    margin-bottom: 25px;
+  }
+
+  .skill {
+    margin-bottom: 20px;
+  }
+
+  .skill-header {
+    font-size: 14px;
+  }
+
+  .progress {
+    height: 12px;
+  }
+}

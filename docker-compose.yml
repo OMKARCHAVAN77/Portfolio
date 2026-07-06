@@ -1,0 +1,7 @@
+services:
+  angular-app:
+    image: devops-angular-app
+    container_name: portfolio-container
+    ports:
+      - "8080:80"
+    restart: unless-stopped
